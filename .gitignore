@@ -1,0 +1,23 @@
+# Secrets
+.env
+*.pem
+*.key
+secrets.*
+
+# Python environments and cache
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local database and runtime files (do not publish server data)
+*.sqlite3
+*.sqlite3-journal
+*.db
+*.log
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
